@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8011:8011" # FastAPI
+      - "8509:8509" # Streamlit
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    restart: always

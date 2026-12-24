@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+pymongo
+google-generativeai
+pillow
+pdf2image
+python-dotenv
+twilio
+requests
+streamlit

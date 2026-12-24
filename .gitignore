@@ -1,0 +1,50 @@
+# Byte-compiled files and caches
+__pycache__/
+*.py[cod]
+
+# Ignore .pyc and __pycache__ in any subdirectory
+**/__pycache__/
+**/*.pyc
+
+# Environment variables
+.env
+*.env
+
+# Virtual environments (in case you use one)
+venv/
+.venv/
+env/
+ENV/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Python test and coverage tools
+.mypy_cache/
+.pytest_cache/
+.pyright/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Mac system file
+.DS_Store
+
+# Frontend temporary build (if you add React/Next later)
+frontend/node_modules/
+frontend/dist/
+
+# Optional: MongoDB dump directories
+dump/
+
+# Optional: Ignore frontend/__pycache__ if using Streamlit or Flask frontend
+frontend/__pycache__/
